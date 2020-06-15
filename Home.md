@@ -14,4 +14,4 @@ Hooks can call back into the team's application when the web job indicates the m
 ## Setting Up Custom CyberSource Reports:
 https://github.com/ucdavis/Sloth/blob/master/Sloth.Integrations.Cybersource/Clients/ReportClient.cs#L33
 Registration Example:
-![](https://www.screencast.com/t/Vnsd84nUQ1GJ)
+https://www.screencast.com/t/Vnsd84nUQ1GJ
