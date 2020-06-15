@@ -10,3 +10,8 @@ Prod: https://sloth-api-production.azurewebsites.net/swagger/index.html
 
 ## Hooks:
 Hooks can call back into the team's application when the web job indicates the money has posted. Currently, only registration test has this functionality. The other teams use web jobs to call into sloth.
+
+## Setting Up Custom CyberSource Reports:
+https://github.com/ucdavis/Sloth/blob/master/Sloth.Integrations.Cybersource/Clients/ReportClient.cs#L33
+Registration Example:
+![](https://www.screencast.com/t/Vnsd84nUQ1GJ)
