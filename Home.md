@@ -17,5 +17,14 @@ Hooks can call back into the team's application when the web job indicates the m
 ## Setting Up Custom CyberSource Reports:
 https://github.com/ucdavis/Sloth/blob/master/Sloth.Integrations.Cybersource/Clients/ReportClient.cs#L33
 
+## Integrating with KFS
+KFS uses SFTP for scrubber upload.  A public/private keypair is required to access the server.  Create the keypair and send the public key to the KFS team and then input the private key into Sloth.
+
+Creating the keypair:
+1. `ssh-keygen -t rsa`
+2. Choose a filename and leave the password blank
+3. To get public key in correct format: `ssh-keygen -e -f <privatekey>`
+4. To get private key in correct format: `ssh-keygen -p -N "" -m pem -f <privatekey>`.  This changes the file in situ.
+
 Registration Example:
 https://www.screencast.com/t/Vnsd84nUQ1GJ
