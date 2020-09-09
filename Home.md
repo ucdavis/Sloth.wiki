@@ -28,3 +28,12 @@ Creating the keypair:
 
 Registration Example:
 https://www.screencast.com/t/Vnsd84nUQ1GJ
+
+## Find missing payment order for Payments:
+`SELECT dbo.Transactions.MerchantTrackingNumber, dbo.Teams.Name, COUNT(*) AS test
+FROM   dbo.Transactions INNER JOIN
+         dbo.Sources ON dbo.Transactions.SourceId = dbo.Sources.Id INNER JOIN
+         dbo.Teams ON dbo.Sources.TeamId = dbo.Teams.Id
+		 where dbo.Teams.Name = 'Payments'
+GROUP BY dbo.Transactions.MerchantTrackingNumber, dbo.Teams.Name
+order by test asc`
