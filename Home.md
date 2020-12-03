@@ -16,6 +16,7 @@ Hooks can call back into the team's application when the web job indicates the m
 
 ## Setting Up Custom CyberSource Reports:
 https://github.com/ucdavis/Sloth/blob/master/Sloth.Integrations.Cybersource/Clients/ReportClient.cs#L33
+![CyberSource Fields](https://github.com/ucdavis/Sloth/blob/master/docs/KFS%20Integration%20Guidance/CyberSourceReport.png)
 
 ## Adding a CyberSource API Key
 Go to Payment Configuration -> Key Management and click "Generate Key".  Create a key of type "API Cert/Secret" and then choose "Shared Secret" on the next step.  Write down the KeyID and Secret, which need to be added into sloth to allow it to access the reports.
