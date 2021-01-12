@@ -30,6 +30,8 @@ Creating the keypair:
 3. To get public key in correct format: `ssh-keygen -e -f <privatekey>`
 4. To get private key in correct format: `ssh-keygen -p -N "" -m pem -f <privatekey>`.  This changes the file in situ.
 
+When setting up the KFS source, the Source Name and Type must match what the other application (registration for example) uses to create the transactions.
+
 Registration Example:
 https://www.screencast.com/t/Vnsd84nUQ1GJ
 
