@@ -30,6 +30,13 @@ Creating the keypair:
 3. To get public key in correct format: `ssh-keygen -e -f <privatekey>`
 4. To get private key in correct format: `ssh-keygen -p -N "" -m pem -f <privatekey>`.  This changes the file in situ.
 
+Connecting (SFTP):
+1. Place the private key file in an accessible location
+2. Terminal command `sftp -i privatekeyfile -P port user@server.ucdavis.edu`.
+
+Notes: Cyphers are negotiated and often problematic, so you can use `-c cypher` to pick a specific cypher to use, and locally you can run `ssh -Q cipher` to see your available cyphers.
+
+## Sources
 When setting up the KFS source, the Source Name and Type must match what the other application (registration for example) uses to create the transactions.
 
 Registration Example:
