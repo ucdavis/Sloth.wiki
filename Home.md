@@ -50,3 +50,15 @@ FROM   dbo.Transactions INNER JOIN
 		 where dbo.Teams.Name = 'Payments'
 GROUP BY dbo.Transactions.MerchantTrackingNumber, dbo.Teams.Name
 order by test asc`
+
+## Active Directory Secret Expired:
+* Jobs will throw a not authorized exception
+* To get to these pages, you **must **login to the azure portal with a ucdavis.edu login
+* The following images show how to get to the area to create a new secret:
+![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory1.png?raw=true)
+![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory2.png?raw=true)
+![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory3.png?raw=true)
+![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory4.png?raw=true)
+
+* Then save the secret in 1Password and update the sloth config settings:
+![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory5.png?raw=true)
