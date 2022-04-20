@@ -7,9 +7,9 @@
 
 Test: https://sloth-api-test.azurewebsites.net/swagger/index.html
 
-Prod: https://sloth-api-production.azurewebsites.net/swagger/index.html
+Prod: https://sloth-api.ucdavis.edu/swagger/index.html
 
-Prod Cloud Flare: https://sloth-api.ucdavis.edu/swagger/index.html
+Prod (legacy): https://sloth-api-production.azurewebsites.net/swagger/index.html
 
 4. If everything is good in test, promote to Prod with the pipe
 
