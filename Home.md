@@ -23,6 +23,10 @@ https://github.com/ucdavis/Sloth/blob/master/Sloth.Integrations.Cybersource/Clie
 ## Adding a CyberSource API Key
 Go to Payment Configuration -> Key Management and click "Generate Key".  Create a key of type "REST -- Shared Secret" and then choose "Shared Secret" on the next step.  Write down the KeyID and Secret, which need to be added into sloth to allow it to access the reports.
 
+Then in sloth, go to the team settings and edit the Integrations card.
+
+Update the Report ApiKey Id and the Report ApiKey Secret
+
 ## Integrating with KFS
 KFS uses SFTP for scrubber upload.  A public/private keypair is required to access the server.  Create the keypair and send the public key to the KFS team and then input the private key into Sloth.
 
