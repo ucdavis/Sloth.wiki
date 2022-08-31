@@ -1,5 +1,12 @@
 # FAQs and Other info for Sloth
 
+## Permissions:
+* System - Can get to anything, but some things will not populate if you don't also have team permissions like the team selector. Can create new teams.
+* Admin - Can update team settings.
+* Approver - Can approve pending transactions
+* Manage - Can create reversals
+
+
 ## Deployment steps:
 1. Wait for the pipe to build and deploy
 2. Test Web site to make sure it is functioning
