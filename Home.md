@@ -68,6 +68,7 @@ order by test asc`
 * Jobs will throw a not authorized exception
 * To get to these pages, you **must **login to the azure portal with a ucdavis.edu login
 * The following images show how to get to the area to create a new secret:
+* Probably just go here: ![](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade)
 ![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory1.png?raw=true)
 ![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory2.png?raw=true)
 ![](https://github.com/ucdavis/Sloth/blob/master/docs/AzureActiveDirectory3.png?raw=true)
